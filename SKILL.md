@@ -182,3 +182,11 @@ Omit empty sections except `NEXT ACTION ALREADY QUEUED`.
 - Partial closure with obvious cleanup left.
 - Placeholders or fake values.
 - Polishing or expanding the user's voice instead of preserving intent.
+
+## History-Aware Repo Execution Loop (Unified)
+
+For broad "address all / don't miss things / read the last 48h–72h and continue" repo closure loops:
+
+- Recover repeated owner asks from recent multi-platform sessions and git history before editing.
+- Reconcile overlapping branch, stash, and worktree changes so no parallel work is silently dropped or overwritten.
+- Fan out independent bounded workers in parallel when safe, fix shared root causes and same-class siblings, verify with real native evidence (including direct `read_file` on screenshots/videos), and iterate until the repeated pain points are closed.
