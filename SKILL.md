@@ -190,3 +190,11 @@ For broad "address all / don't miss things / read the last 48h–72h and continu
 - Recover repeated owner asks from recent multi-platform sessions and git history before editing.
 - Reconcile overlapping branch, stash, and worktree changes so no parallel work is silently dropped or overwritten.
 - Fan out independent bounded workers in parallel when safe, fix shared root causes and same-class siblings, verify with real native evidence (including direct `read_file` on screenshots/videos), and iterate until the repeated pain points are closed.
+
+## Linear Intent-Closure Lock (Unified)
+
+When locking unfinished intent into Linear:
+
+- Prefer updating existing Linear issues over creating duplicates; tighten state, priority, parent/child, project, blockers, and proof comments.
+- Never place raw ideas, broad audits, research, or verification-only items into active cycles — cycles hold execution-ready work only.
+- Do not create unsolicited repo markdown reports or local ledger files when Linear itself is the requested execution lock.
